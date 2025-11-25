@@ -1,0 +1,28 @@
+<svg width="500" height="100" viewBox="0 0 500 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+    <linearGradient id="leftGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#C1FF2D;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#3A9D23;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="rightGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#2DCFFF;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#234E9D;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="slashGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#2DCFFF;stop-opacity:1" />
+        <stop offset="50%" style="stop-color:#C1FF2D;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#3A9D23;stop-opacity:1" />
+    </linearGradient>
+</defs>
+
+<g transform="translate(35, 0)">
+
+    <g transform="translate(0, 0)">
+        <path d="M50 0L0 50L50 100L60 90L20 50L60 10L50 0Z" fill="url(#leftGradient)"/>
+        <path d="M150 0L200 50L150 100L140 90L180 50L140 10L150 0Z" fill="url(#rightGradient)"/>
+        <rect x="105" y="0" width="10" height="100" transform="rotate(20 95 0)" fill="url(#slashGradient)"/>
+    </g>
+    
+    <text x="210" y="65" font-family="Arial, sans-serif" font-size="50" font-weight="bold" fill="#FFFFFF">DevTree</text>
+
+</g> </svg>
